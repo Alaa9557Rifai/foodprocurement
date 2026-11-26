@@ -1,0 +1,1658 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alaa Al Rifai | Food Procurement &amp; Supply Chain</title>
+    <meta name="description" content="Alaa Al Rifai — Food Procurement, Supplier Coordination, Inventory Planning &amp; Cross-Border Supply Chain professional bridging China, Türkiye, and Syria." />
+
+    <!-- Google Fonts with graceful system fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: {
+                            950: '#052E16',
+                            900: '#14532D',
+                            800: '#166534',
+                            700: '#15803D',
+                            600: '#16A34A',
+                        },
+                        slateDark: {
+                            950: '#090E17',
+                            900: '#0F172A',
+                            800: '#1E293B',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Inter"', '"Noto Sans SC"', 'system-ui', '-apple-system', 'sans-serif'],
+                        display: ['"Plus Jakarta Sans"', '"Inter"', '"Noto Sans SC"', 'system-ui', 'sans-serif'],
+                        arabic: ['"Noto Sans Arabic"', '"Inter"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        html[lang="ar"] body {
+            font-family: 'Noto Sans Arabic', 'Inter', system-ui, sans-serif;
+        }
+        html[lang="en"] body {
+            font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+        }
+        html[lang="zh-CN"] body {
+            font-family: 'Inter', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(16px);
+            transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media print {
+            header, .no-print, #toast-container {
+                display: none !important;
+            }
+            body {
+                background: #FFFFFF !important;
+                color: #0F172A !important;
+                font-size: 10.5pt;
+            }
+            .reveal {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+            section {
+                padding-top: 1.1rem !important;
+                padding-bottom: 1.1rem !important;
+                break-inside: avoid;
+            }
+            .print-dark-reset {
+                background: #F8FAFC !important;
+                color: #0F172A !important;
+                border: 1px solid #CBD5E1 !important;
+            }
+            .print-dark-reset * {
+                color: #0F172A !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-slate-900 antialiased selection:bg-forest-800 selection:text-white overflow-x-hidden">
+
+    <!-- ==================== STICKY NAVIGATION & TRILINGUAL SWITCHER ==================== -->
+    <header class="sticky top-0 z-50 bg-white/92 backdrop-blur-md border-b border-stone-200/90">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 gap-3">
+                <!-- Brand -->
+                <a href="#top" class="flex items-center gap-2.5 group focus:outline-none">
+                    <div class="w-9 h-9 rounded-xl bg-forest-900 text-white flex items-center justify-center font-bold text-sm tracking-tight shadow-sm group-hover:bg-forest-700 transition-colors">
+                        AR
+                    </div>
+                    <div class="leading-tight">
+                        <div class="font-bold text-slate-900 text-sm sm:text-base tracking-tight flex items-center gap-1.5">
+                            <span>Alaa Al Rifai</span>
+                            <span class="hidden sm:inline text-xs font-medium text-amber-700 font-arabic">علاء الرفاعي</span>
+                        </div>
+                        <div class="text-[11px] text-slate-500 font-medium truncate max-w-[155px] sm:max-w-none" data-i18n="nav_subtitle">
+                            食品采购与供应链管理
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden lg:flex items-center gap-1 text-sm font-medium text-slate-600">
+                    <a href="#workflow" class="px-3 py-2 rounded-lg hover:text-forest-900 hover:bg-stone-100 transition-colors" data-i18n="nav_workflow">供应链闭环</a>
+                    <a href="#capabilities" class="px-3 py-2 rounded-lg hover:text-forest-900 hover:bg-stone-100 transition-colors" data-i18n="nav_capabilities">核心能力</a>
+                    <a href="#languages" class="px-3 py-2 rounded-lg hover:text-forest-900 hover:bg-stone-100 transition-colors" data-i18n="nav_languages">三语优势</a>
+                    <a href="#experience" class="px-3 py-2 rounded-lg hover:text-forest-900 hover:bg-stone-100 transition-colors" data-i18n="nav_experience">工作履历</a>
+                    <a href="#education" class="px-3 py-2 rounded-lg hover:text-forest-900 hover:bg-stone-100 transition-colors" data-i18n="nav_education">教育与认证</a>
+                    <a href="#contact" class="px-3 py-2 rounded-lg hover:text-forest-900 hover:bg-stone-100 transition-colors" data-i18n="nav_contact">联系我</a>
+                </nav>
+
+                <!-- Language Switcher + Mobile Toggle -->
+                <div class="flex items-center gap-2">
+                    <div class="inline-flex items-center p-1 rounded-xl bg-stone-100 border border-stone-200 shadow-inner" role="group" aria-label="Language Switcher">
+                        <button type="button" onclick="setLanguage('zh')" data-lang-btn="zh" class="lang-btn px-2.5 sm:px-3 py-1.5 text-xs font-semibold rounded-lg transition-all cursor-pointer">中文</button>
+                        <button type="button" onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2.5 sm:px-3 py-1.5 text-xs font-semibold rounded-lg transition-all cursor-pointer">EN</button>
+                        <button type="button" onclick="setLanguage('ar')" data-lang-btn="ar" class="lang-btn px-2.5 sm:px-3 py-1.5 text-xs font-semibold rounded-lg transition-all cursor-pointer font-arabic">العربية</button>
+                    </div>
+
+                    <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu"
+                        class="lg:hidden p-2 rounded-xl text-slate-600 hover:text-forest-900 hover:bg-stone-100 border border-stone-200 transition-colors">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Dropdown -->
+            <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-stone-100">
+                <div class="grid grid-cols-2 gap-1.5 text-sm font-medium text-slate-700">
+                    <a href="#workflow" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-stone-100" data-i18n="nav_workflow">供应链闭环</a>
+                    <a href="#capabilities" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-stone-100" data-i18n="nav_capabilities">核心能力</a>
+                    <a href="#languages" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-stone-100" data-i18n="nav_languages">三语优势</a>
+                    <a href="#experience" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-stone-100" data-i18n="nav_experience">工作履历</a>
+                    <a href="#education" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl hover:bg-stone-100" data-i18n="nav_education">教育与认证</a>
+                    <a href="#contact" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-xl bg-emerald-50 text-forest-900 font-semibold" data-i18n="nav_contact">联系我</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- ==================== 1. HERO SECTION ==================== -->
+        <section class="relative pt-10 pb-14 sm:pt-16 sm:pb-20 overflow-hidden">
+            <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+                <div class="absolute -top-24 -end-24 w-96 h-96 rounded-full bg-emerald-100/60 blur-3xl"></div>
+                <div class="absolute top-1/2 -start-24 w-80 h-80 rounded-full bg-amber-100/50 blur-3xl"></div>
+            </div>
+
+            <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                    <!-- Left Hero Content -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-forest-900 text-xs sm:text-sm font-semibold shadow-sm">
+                            <span class="relative flex h-2 w-2">
+                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-2 w-2 bg-forest-700"></span>
+                            </span>
+                            <span data-i18n="hero_badge">开放沟通 · 食品采购、供应链与跨国运营机会</span>
+                        </div>
+
+                        <div class="space-y-3">
+                            <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
+                                    Alaa Al Rifai
+                                </h1>
+                                <span class="text-xl sm:text-2xl font-bold text-amber-700 font-arabic">علاء الرفاعي</span>
+                            </div>
+                            <p class="text-lg sm:text-2xl font-bold text-forest-800 leading-snug" data-i18n="hero_headline">
+                                食品采购、供应商协同与跨境供应链运营专家
+                            </p>
+                        </div>
+
+                        <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl" data-i18n="hero_summary">
+                            具备餐饮多品类采购、供应商比价协调、库存计划与跨境物流实战经验；兼具国际贸易学经济学硕士学位，以及中国、土耳其与叙利亚三国的运营与行政管理履历。
+                        </p>
+
+                        <!-- Location & Languages Quick Row -->
+                        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-slate-600 pt-1">
+                            <span class="inline-flex items-center gap-1.5 font-medium">
+                                <svg class="w-4 h-4 text-forest-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                                <span data-i18n="location_text">中国 · 北京 / 深圳</span>
+                            </span>
+                            <span class="inline-flex items-center gap-1.5 font-medium">
+                                <svg class="w-4 h-4 text-amber-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+                                </svg>
+                                <span data-i18n="hero_lang_inline">阿拉伯语（母语） · 英语（专业流利） · 中文（中级交流）</span>
+                            </span>
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="flex flex-wrap items-center gap-3 pt-2 no-print">
+                            <a href="#contact"
+                                class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-forest-900 hover:bg-forest-700 text-white text-sm font-semibold shadow-sm transition-all">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                                <span data-i18n="cta_contact">联系沟通</span>
+                            </a>
+                            <button type="button" onclick="window.print()"
+                                class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-stone-100 text-slate-900 border border-stone-300 text-sm font-semibold shadow-sm transition-all cursor-pointer">
+                                <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+                                </svg>
+                                <span data-i18n="cta_print">打印 / 保存 PDF</span>
+                            </button>
+                            <a href="#workflow"
+                                class="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 text-sm font-semibold transition-all">
+                                <span data-i18n="cta_workflow">查看供应链实操闭环</span>
+                                <span aria-hidden="true" class="rtl:rotate-180 inline-block">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero Panel: Procurement Category & Scope Matrix -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-forest-950 rounded-2xl p-5 sm:p-6 text-white shadow-xl border border-emerald-900/80 print-dark-reset">
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <div>
+                                    <div class="text-[11px] uppercase tracking-wider text-emerald-400 font-semibold" data-i18n="matrix_kicker">采购与交付实操覆盖</div>
+                                    <h2 class="text-base font-bold text-white" data-i18n="matrix_title">多品类食品供应链管理矩阵</h2>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-full bg-emerald-900/80 text-emerald-200 border border-emerald-700/70 text-[11px] font-semibold" data-i18n="matrix_badge">端到端落地</span>
+                            </div>
+
+                            <!-- 5 Purchasing Categories from Resume -->
+                            <div class="grid grid-cols-2 gap-2.5 mb-4">
+                                <div class="rounded-xl bg-white/5 border border-white/10 p-3">
+                                    <div class="text-xs font-bold text-emerald-300 mb-0.5" data-i18n="cat_1_title">食品原料</div>
+                                    <div class="text-[11px] text-slate-300" data-i18n="cat_1_sub">品质把控与稳定供货</div>
+                                </div>
+                                <div class="rounded-xl bg-white/5 border border-white/10 p-3">
+                                    <div class="text-xs font-bold text-emerald-300 mb-0.5" data-i18n="cat_2_title">饮品耗材</div>
+                                    <div class="text-[11px] text-slate-300" data-i18n="cat_2_sub">交期谈判与补货计划</div>
+                                </div>
+                                <div class="rounded-xl bg-white/5 border border-white/10 p-3">
+                                    <div class="text-xs font-bold text-amber-300 mb-0.5" data-i18n="cat_3_title">包装材料</div>
+                                    <div class="text-[11px] text-slate-300" data-i18n="cat_3_sub">多供应商比价与控本</div>
+                                </div>
+                                <div class="rounded-xl bg-white/5 border border-white/10 p-3">
+                                    <div class="text-xs font-bold text-amber-300 mb-0.5" data-i18n="cat_4_title">设备与日常物资</div>
+                                    <div class="text-[11px] text-slate-300" data-i18n="cat_4_sub">新店筹备与运营保障</div>
+                                </div>
+                            </div>
+
+                            <!-- Operational Pillars Footer inside Card -->
+                            <div class="rounded-xl bg-emerald-900/40 border border-emerald-800/80 p-3.5 space-y-2">
+                                <div class="text-xs font-bold text-emerald-300 uppercase tracking-wider" data-i18n="matrix_focus_label">核心协同链路</div>
+                                <div class="flex flex-wrap gap-1.5 text-[11px] font-semibold">
+                                    <span class="px-2.5 py-1 rounded-lg bg-forest-950/90 text-slate-200 border border-emerald-800/70" data-i18n="pill_quote">比价议价</span>
+                                    <span class="px-2.5 py-1 rounded-lg bg-forest-950/90 text-slate-200 border border-emerald-800/70" data-i18n="pill_inv">库存与采购排期</span>
+                                    <span class="px-2.5 py-1 rounded-lg bg-forest-950/90 text-slate-200 border border-emerald-800/70" data-i18n="pill_license">证照与检查对接</span>
+                                    <span class="px-2.5 py-1 rounded-lg bg-forest-950/90 text-amber-200 border border-amber-700/50" data-i18n="pill_cross">跨境货运与进出口单证</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 High-Impact Snapshot Cards -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5 mt-10 sm:mt-12">
+                    <div class="bg-white rounded-2xl p-4 sm:p-5 border border-stone-200 shadow-sm hover:shadow-md hover:border-forest-700 transition-all">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-forest-900 tracking-tight" data-i18n="stat_1_val">5 大品类</div>
+                        <div class="text-xs sm:text-sm font-semibold text-slate-900 mt-1" data-i18n="stat_1_title">全链路采购协同</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="stat_1_sub">食品 · 饮品 · 包装 · 设备 · 物资</div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 sm:p-5 border border-stone-200 shadow-sm hover:shadow-md hover:border-forest-700 transition-all">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight" data-i18n="stat_2_val">3 国实战</div>
+                        <div class="text-xs sm:text-sm font-semibold text-forest-800 mt-1" data-i18n="stat_2_title">跨国贸易与运营</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="stat_2_sub">中国 · 土耳其 · 叙利亚</div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 sm:p-5 border border-stone-200 shadow-sm hover:shadow-md hover:border-amber-400 transition-all">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-amber-700 tracking-tight" data-i18n="stat_3_val">3 门语言</div>
+                        <div class="text-xs sm:text-sm font-semibold text-slate-900 mt-1" data-i18n="stat_3_title">跨文化供应商谈判</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="stat_3_sub">阿语母语 · 英语流利 · 中文交流</div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-4 sm:p-5 border border-stone-200 shadow-sm hover:shadow-md hover:border-forest-700 transition-all">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight" data-i18n="stat_4_val">90h PMP</div>
+                        <div class="text-xs sm:text-sm font-semibold text-forest-800 mt-1" data-i18n="stat_4_title">项目管理 + Excel 认证</div>
+                        <div class="text-xs text-slate-500 mt-1" data-i18n="stat_4_sub">国际贸易经济学硕士（USTB）</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 2. INTERACTIVE SUPPLY CHAIN WORKFLOW ==================== -->
+        <section id="workflow" class="py-14 sm:py-20 bg-white border-y border-stone-200/90 scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-8 reveal">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-forest-800 mb-2">
+                        <span class="w-6 h-0.5 bg-forest-800 rounded-full"></span>
+                        <span data-i18n="wf_kicker">端到端实操方法论</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight" data-i18n="wf_title">
+                        食品采购与供应链运营闭环
+                    </h2>
+                    <p class="mt-2 text-slate-600 text-sm sm:text-base" data-i18n="wf_desc">
+                        点击以下 4 个核心环节，查看我在寻源比价、库存履约、新店开业合规及跨境物流中的具体实操职责。
+                    </p>
+                </div>
+
+                <!-- 4 Interactive Stage Selector Buttons -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6 reveal" role="tablist">
+                    <button type="button" onclick="selectStage(0)" data-stage-btn="0"
+                        class="stage-btn text-start p-4 rounded-2xl border transition-all cursor-pointer"></button>
+                    <button type="button" onclick="selectStage(1)" data-stage-btn="1"
+                        class="stage-btn text-start p-4 rounded-2xl border transition-all cursor-pointer"></button>
+                    <button type="button" onclick="selectStage(2)" data-stage-btn="2"
+                        class="stage-btn text-start p-4 rounded-2xl border transition-all cursor-pointer"></button>
+                    <button type="button" onclick="selectStage(3)" data-stage-btn="3"
+                        class="stage-btn text-start p-4 rounded-2xl border transition-all cursor-pointer"></button>
+                </div>
+
+                <!-- Stage Detail Panel -->
+                <div class="bg-stone-50 rounded-2xl border border-stone-200 p-6 sm:p-8 reveal">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                        <div class="lg:col-span-5 space-y-3">
+                            <span id="stage-tag" class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-forest-900"></span>
+                            <h3 id="stage-heading" class="text-xl sm:text-2xl font-extrabold text-slate-900"></h3>
+                            <p id="stage-summary" class="text-sm sm:text-base text-slate-600 leading-relaxed"></p>
+                        </div>
+                        <div class="lg:col-span-7 bg-white rounded-xl p-5 border border-stone-200/90">
+                            <div class="text-xs font-bold uppercase tracking-wider text-forest-800 mb-3" data-i18n="wf_actions_label">关键执行内容</div>
+                            <ul id="stage-points" class="space-y-2.5 text-sm text-slate-700"></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 3. SELECTED ACHIEVEMENTS & CAPABILITIES ==================== -->
+        <section id="capabilities" class="py-14 sm:py-20 scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-10 reveal">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-forest-800 mb-2">
+                        <span class="w-6 h-0.5 bg-forest-800 rounded-full"></span>
+                        <span data-i18n="cap_kicker">关键交付亮点</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight" data-i18n="cap_title">
+                        核心成果与供应链专长
+                    </h2>
+                </div>
+
+                <!-- 2 Achievement Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8 reveal">
+                    <div class="bg-forest-950 text-white rounded-2xl p-6 sm:p-8 border border-emerald-900 print-dark-reset">
+                        <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold mb-4" data-i18n="ach_1_tag">新店筹备与供应就绪</span>
+                        <h3 class="text-xl sm:text-2xl font-bold mb-3" data-i18n="ach_1_title">支撑深圳分店开业落地</h3>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed" data-i18n="ach_1_desc">
+                            通过系统统筹采购计划制定、供应商就绪协调、装修进度跟进及招聘支持，保障 BRBR 深圳新店按期完成开业筹备与稳定运营。
+                        </p>
+                    </div>
+
+                    <div class="bg-slateDark-900 text-white rounded-2xl p-6 sm:p-8 border border-slate-800 print-dark-reset">
+                        <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-300 text-xs font-bold mb-4" data-i18n="ach_2_tag">多品类谈判与成本控制</span>
+                        <h3 class="text-xl sm:text-2xl font-bold mb-3" data-i18n="ach_2_title">多品类采购协调与交期谈判</h3>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed" data-i18n="ach_2_desc">
+                            统筹食品、饮品、包装、设备及日常耗材采购，横向对比供应商报价并谈判交付条款，在满足门店运营要求与产品品质的前提下严控采购成本。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 4 Capability Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+                    <div class="bg-white rounded-2xl p-5 border border-stone-200 shadow-sm hover:border-forest-700 transition-all">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-50 text-forest-800 flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2" data-i18n="c1_title">比价议价与成本管控</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="c1_desc">系统对比多家供应商报价与服务方案，谈判交期与履约条款，兼顾运营稳定性与采购成本优化。</p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-5 border border-stone-200 shadow-sm hover:border-forest-700 transition-all">
+                        <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2" data-i18n="c2_title">库存规划与供货连续性</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="c2_desc">制定采购排期与库存补货计划，持续跟进订单执行、产品质量及异常交付处理，防范断供风险。</p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-5 border border-stone-200 shadow-sm hover:border-forest-700 transition-all">
+                        <div class="w-10 h-10 rounded-xl bg-stone-100 text-slate-900 flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2" data-i18n="c3_title">合规证照与多方协调</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="c3_desc">直接对接物业、当地行政部门及服务商，高效推进证照办理、检查验收、装修施工及内部跨部门协同。</p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-5 border border-stone-200 shadow-sm hover:border-forest-700 transition-all">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-50 text-forest-800 flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2" data-i18n="c4_title">跨境物流与进出口单证</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="c4_desc">熟悉跨境供应商寻源、国际发运追踪、商业发票编制以及进出口交易、财务与行政单证归档。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 4. TRILINGUAL SUPPLY CHAIN EDGE ==================== -->
+        <section id="languages" class="py-14 sm:py-20 bg-white border-y border-stone-200/90 scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-10 reveal">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-forest-800 mb-2">
+                        <span class="w-6 h-0.5 bg-forest-800 rounded-full"></span>
+                        <span data-i18n="lang_kicker">跨国供应商沟通壁垒</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight" data-i18n="lang_title">
+                        三语能力在供应链中的实战价值
+                    </h2>
+                    <p class="mt-2.5 text-slate-600 text-sm sm:text-base" data-i18n="lang_desc">
+                        食品制造与餐饮供应链往往横跨国内工厂与海外市场，具备阿 / 英 / 中三语能力可直接消除供应商沟通损耗。点击下方按钮可随时切换整站语言。
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+                    <!-- Arabic -->
+                    <div class="bg-stone-50 rounded-2xl p-6 border border-stone-200 hover:border-amber-400 hover:bg-white transition-all flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-2.5 py-1 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold mb-2" data-i18n="l_ar_lvl">母语 · Native</span>
+                            <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                                <span data-i18n="l_ar_name">阿拉伯语</span>
+                                <span class="text-base text-amber-700 font-arabic">العربية</span>
+                            </h3>
+                            <div class="w-full h-2 rounded-full bg-stone-200 overflow-hidden mb-4">
+                                <div class="h-full bg-amber-600 rounded-full w-full"></div>
+                            </div>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-5" data-i18n="l_ar_desc">
+                                直接对接中东及阿拉伯语区采购商、原料供应商及合规伙伴，精准把控当地食品消费习惯与商业条款谈判。
+                            </p>
+                        </div>
+                        <button type="button" onclick="setLanguage('ar')"
+                            class="w-full py-2.5 px-4 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-700 hover:text-white text-amber-900 text-xs sm:text-sm font-semibold transition-all cursor-pointer no-print"
+                            data-i18n="btn_ar">切换至阿拉伯语预览</button>
+                    </div>
+
+                    <!-- English -->
+                    <div class="bg-stone-50 rounded-2xl p-6 border border-stone-200 hover:border-forest-700 hover:bg-white transition-all flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-2.5 py-1 rounded-lg bg-emerald-100 text-forest-900 text-xs font-bold mb-2" data-i18n="l_en_lvl">专业流利 · Full Professional</span>
+                            <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                                <span data-i18n="l_en_name">英语</span>
+                                <span class="text-sm text-forest-800">English</span>
+                            </h3>
+                            <div class="w-full h-2 rounded-full bg-stone-200 overflow-hidden mb-4">
+                                <div class="h-full bg-forest-800 rounded-full w-[95%]"></div>
+                            </div>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-5" data-i18n="l_en_desc">
+                                熟练处理国际贸易合同、进出口单证与发票、跨国物流追踪、多部门协同汇报及海外客户与供应商谈判。
+                            </p>
+                        </div>
+                        <button type="button" onclick="setLanguage('en')"
+                            class="w-full py-2.5 px-4 rounded-xl border border-emerald-300 bg-emerald-50 hover:bg-forest-800 hover:text-white text-forest-900 text-xs sm:text-sm font-semibold transition-all cursor-pointer no-print"
+                            data-i18n="btn_en">切换至英文预览</button>
+                    </div>
+
+                    <!-- Mandarin -->
+                    <div class="bg-stone-50 rounded-2xl p-6 border border-stone-200 hover:border-slate-700 hover:bg-white transition-all flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-2.5 py-1 rounded-lg bg-slate-200 text-slate-900 text-xs font-bold mb-2" data-i18n="l_zh_lvl">中级交流 · Intermediate</span>
+                            <h3 class="text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
+                                <span data-i18n="l_zh_name">中文（普通话）</span>
+                                <span class="text-sm text-slate-500">中文</span>
+                            </h3>
+                            <div class="w-full h-2 rounded-full bg-stone-200 overflow-hidden mb-4">
+                                <div class="h-full bg-slate-900 rounded-full w-[70%]"></div>
+                            </div>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-5" data-i18n="l_zh_desc">
+                                可直接在北京与深圳对接本土食品供应商、设备与包装服务商、物业及地方行政审批部门，推进一线落地执行。
+                            </p>
+                        </div>
+                        <button type="button" onclick="setLanguage('zh')"
+                            class="w-full py-2.5 px-4 rounded-xl border border-stone-300 bg-white hover:bg-slate-900 hover:text-white text-slate-900 text-xs sm:text-sm font-semibold transition-all cursor-pointer no-print"
+                            data-i18n="btn_zh">当前为中文预览</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 5. EXPERIENCE TIMELINE (FILTERABLE) ==================== -->
+        <section id="experience" class="py-14 sm:py-20 scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 reveal">
+                    <div>
+                        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-forest-800 mb-2">
+                            <span class="w-6 h-0.5 bg-forest-800 rounded-full"></span>
+                            <span data-i18n="exp_kicker">职业轨迹</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight" data-i18n="exp_title">
+                            采购、供应链与跨国运营履历
+                        </h2>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2 no-print" role="group" aria-label="Filter experience by market">
+                        <button type="button" onclick="filterExperience('all')" data-exp-filter="all" class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer" data-i18n="filter_all">全部 (4)</button>
+                        <button type="button" onclick="filterExperience('china')" data-exp-filter="china" class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer" data-i18n="filter_china">中国</button>
+                        <button type="button" onclick="filterExperience('turkiye')" data-exp-filter="turkiye" class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer" data-i18n="filter_turkiye">土耳其</button>
+                        <button type="button" onclick="filterExperience('syria')" data-exp-filter="syria" class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer" data-i18n="filter_syria">叙利亚</button>
+                    </div>
+                </div>
+
+                <div id="experience-list" class="relative border-s-2 border-stone-300 ms-3 sm:ms-4 space-y-6 reveal">
+                    <!-- Dynamic rendering -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 6. EDUCATION, SKILLS & CERTIFICATIONS ==================== -->
+        <section id="education" class="py-14 sm:py-20 bg-white border-t border-stone-200/90 scroll-mt-16">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl mb-10 reveal">
+                    <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-forest-800 mb-2">
+                        <span class="w-6 h-0.5 bg-forest-800 rounded-full"></span>
+                        <span data-i18n="edu_kicker">教育与工具认证</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight" data-i18n="edu_title">
+                        学术背景、供应链技能与培训认证
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 reveal">
+                    <!-- Education -->
+                    <div class="lg:col-span-7 space-y-5">
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400" data-i18n="edu_sub">高等教育</h3>
+
+                        <div class="bg-stone-50 rounded-2xl p-6 border border-stone-200 hover:border-forest-700 transition-all">
+                            <div class="flex flex-wrap items-start justify-between gap-2 mb-2">
+                                <div>
+                                    <span class="inline-block px-2.5 py-0.5 rounded-md bg-emerald-100 text-forest-900 text-xs font-bold mb-1.5" data-i18n="edu_1_tag">经济学硕士</span>
+                                    <h4 class="text-lg font-bold text-slate-900" data-i18n="edu_1_school">北京科技大学（USTB）</h4>
+                                </div>
+                                <span dir="ltr" class="text-xs font-semibold text-slate-600 bg-white px-2.5 py-1 rounded-lg border border-stone-200">
+                                    Sep 2019 – Jul 2020 &amp; Sep 2023 – Jul 2025
+                                </span>
+                            </div>
+                            <div class="text-sm font-semibold text-forest-800 mb-1" data-i18n="edu_1_major">国际贸易（Master of Economics, International Trade）</div>
+                            <div class="text-xs text-slate-500" data-i18n="edu_1_loc">中国 · 北京</div>
+                        </div>
+
+                        <div class="bg-stone-50 rounded-2xl p-6 border border-stone-200 hover:border-amber-400 transition-all">
+                            <div class="flex flex-wrap items-start justify-between gap-2 mb-2">
+                                <div>
+                                    <span class="inline-block px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-900 text-xs font-bold mb-1.5" data-i18n="edu_2_tag">经济学学士</span>
+                                    <h4 class="text-lg font-bold text-slate-900" data-i18n="edu_2_school">大马士革大学（Damascus University）</h4>
+                                </div>
+                                <span dir="ltr" class="text-xs font-semibold text-slate-600 bg-white px-2.5 py-1 rounded-lg border border-stone-200">
+                                    Sep 2012 – Jul 2016
+                                </span>
+                            </div>
+                            <div class="text-sm font-semibold text-amber-800 mb-1" data-i18n="edu_2_major">银行与保险（Bachelor of Economics, Banking and Insurance）</div>
+                            <div class="text-xs text-slate-500" data-i18n="edu_2_loc">叙利亚 · 大马士革</div>
+                        </div>
+                    </div>
+
+                    <!-- Skills & Certifications -->
+                    <div class="lg:col-span-5 space-y-5">
+                        <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400" data-i18n="skills_sub">核心技能与专业培训</h3>
+
+                        <div class="bg-stone-50 rounded-2xl p-6 border border-stone-200">
+                            <h4 class="text-sm font-bold text-slate-900 mb-3.5" data-i18n="skills_g1">采购与供应链技能</h4>
+                            <div id="skills-core" class="flex flex-wrap gap-2"></div>
+                        </div>
+
+                        <div class="bg-stone-50 rounded-2xl p-6 border border-stone-200">
+                            <h4 class="text-sm font-bold text-slate-900 mb-3.5" data-i18n="skills_g2">数据分析与项目管理认证</h4>
+                            <ul id="skills-cert" class="space-y-2.5 text-sm text-slate-700"></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 7. CONTACT FOOTER ==================== -->
+        <section id="contact" class="py-14 sm:py-20 bg-slateDark-950 text-white scroll-mt-16 print-dark-reset">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-gradient-to-br from-forest-950 via-slateDark-900 to-slateDark-900 rounded-3xl p-7 sm:p-12 border border-emerald-900/60 shadow-2xl">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 space-y-4">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-semibold">
+                                <span data-i18n="contact_loc">现居中国：北京 / 深圳</span>
+                            </div>
+                            <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white" data-i18n="contact_title">
+                                欢迎交流食品采购与供应链合作机会
+                            </h2>
+                            <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl" data-i18n="contact_desc">
+                                如您的食品制造、餐饮连锁或跨境贸易团队需要兼具多品类采购统筹、供应商管理与阿/英/中三语背景的供应链人才，欢迎随时联系。
+                            </p>
+                        </div>
+
+                        <div class="lg:col-span-5 space-y-3.5">
+                            <div class="rounded-2xl bg-slate-900/90 border border-slate-700/80 p-4 flex items-center justify-between gap-3">
+                                <div class="min-w-0">
+                                    <div class="text-xs text-slate-400 font-medium mb-0.5" data-i18n="contact_phone_label">联系电话</div>
+                                    <a href="tel:+8618210301565" dir="ltr" class="text-sm sm:text-base font-bold text-white hover:text-emerald-300 transition-colors block truncate">+86 182 1030 1565</a>
+                                </div>
+                                <button type="button" onclick="copyToClipboard('+86 182 1030 1565', 'phone')"
+                                    class="shrink-0 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-forest-700 text-slate-200 hover:text-white text-xs font-semibold border border-slate-700 transition-all cursor-pointer no-print"
+                                    data-i18n="btn_copy">复制</button>
+                            </div>
+
+                            <div class="rounded-2xl bg-slate-900/90 border border-slate-700/80 p-4 flex items-center justify-between gap-3">
+                                <div class="min-w-0">
+                                    <div class="text-xs text-slate-400 font-medium mb-0.5" data-i18n="contact_email_label">电子邮箱</div>
+                                    <a href="mailto:alaaalrefai9557@hotmail.com" dir="ltr" class="text-sm sm:text-base font-bold text-white hover:text-emerald-300 transition-colors block truncate">alaaalrefai9557@hotmail.com</a>
+                                </div>
+                                <button type="button" onclick="copyToClipboard('alaaalrefai9557@hotmail.com', 'email')"
+                                    class="shrink-0 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-forest-700 text-slate-200 hover:text-white text-xs font-semibold border border-slate-700 transition-all cursor-pointer no-print"
+                                    data-i18n="btn_copy">复制</button>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-3 pt-1 no-print">
+                                <a href="mailto:alaaalrefai9557@hotmail.com?subject=Food%20Procurement%20%26%20Supply%20Chain%20Inquiry"
+                                    class="py-3 px-4 rounded-xl bg-forest-700 hover:bg-forest-600 text-white text-xs sm:text-sm font-bold text-center transition-all">
+                                    <span data-i18n="btn_email">发送邮件</span>
+                                </a>
+                                <button type="button" onclick="window.print()"
+                                    class="py-3 px-4 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold text-center border border-white/15 transition-all cursor-pointer">
+                                    <span data-i18n="cta_print">打印 / 保存 PDF</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+                    <div class="flex items-center gap-2">
+                        <span class="font-semibold text-slate-300">Alaa Al Rifai</span>
+                        <span>·</span>
+                        <span class="font-arabic text-amber-400/90">علاء الرفاعي</span>
+                    </div>
+                    <div data-i18n="footer_note">食品采购与供应链个人主页 · 支持 中文 / English / العربية 实时切换</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="fixed bottom-5 end-5 z-50 pointer-events-none flex flex-col gap-2"></div>
+
+    <script>
+        const I18N = {
+            zh: {
+                dir: 'ltr',
+                htmlLang: 'zh-CN',
+                pageTitle: 'Alaa Al Rifai | 食品采购与供应链管理',
+                nav_subtitle: '食品采购与供应链管理',
+                nav_workflow: '供应链闭环',
+                nav_capabilities: '核心能力',
+                nav_languages: '三语优势',
+                nav_experience: '工作履历',
+                nav_education: '教育与认证',
+                nav_contact: '联系我',
+
+                hero_badge: '开放沟通 · 食品采购、供应链与跨国运营机会',
+                hero_headline: '食品采购、供应商协同与跨境供应链运营专家',
+                hero_summary: '具备餐饮多品类采购、供应商协调、库存计划及跨境物流实战经验；融合国际贸易学经济学硕士背景与中国、土耳其、叙利亚三国的运营及行政管理履历。',
+                location_text: '中国 · 北京 / 深圳',
+                hero_lang_inline: '阿拉伯语（母语） · 英语（专业流利） · 中文（中级交流）',
+                cta_contact: '联系沟通',
+                cta_print: '打印 / 保存 PDF',
+                cta_workflow: '查看供应链实操闭环',
+
+                matrix_kicker: '采购与交付实操覆盖',
+                matrix_title: '多品类食品供应链管理矩阵',
+                matrix_badge: '端到端落地',
+                cat_1_title: '食品原料',
+                cat_1_sub: '品质把控与稳定供货',
+                cat_2_title: '饮品耗材',
+                cat_2_sub: '交期谈判与补货计划',
+                cat_3_title: '包装材料',
+                cat_3_sub: '多供应商比价与控本',
+                cat_4_title: '设备与日常物资',
+                cat_4_sub: '新店筹备与运营保障',
+                matrix_focus_label: '核心协同链路',
+                pill_quote: '比价议价',
+                pill_inv: '库存与采购排期',
+                pill_license: '证照与检查对接',
+                pill_cross: '跨境货运与进出口单证',
+
+                stat_1_val: '5 大品类',
+                stat_1_title: '全链路采购协同',
+                stat_1_sub: '食品 · 饮品 · 包装 · 设备 · 物资',
+                stat_2_val: '3 国实战',
+                stat_2_title: '跨国贸易与运营',
+                stat_2_sub: '中国 · 土耳其 · 叙利亚',
+                stat_3_val: '3 门语言',
+                stat_3_title: '跨文化供应商谈判',
+                stat_3_sub: '阿语母语 · 英语流利 · 中文交流',
+                stat_4_val: '90h PMP',
+                stat_4_title: '项目管理 + Excel 认证',
+                stat_4_sub: '国际贸易经济学硕士（USTB）',
+
+                wf_kicker: '端到端实操方法论',
+                wf_title: '食品采购与供应链运营闭环',
+                wf_desc: '点击以下 4 个核心环节，查看我在寻源比价、库存履约、新店开业合规及跨境物流中的具体实操职责。',
+                wf_actions_label: '关键执行内容',
+
+                cap_kicker: '关键交付亮点',
+                cap_title: '核心成果与供应链专长',
+                ach_1_tag: '新店筹备与供应就绪',
+                ach_1_title: '支撑深圳分店开业落地',
+                ach_1_desc: '通过统筹采购规划、供应商就绪协调、装修进度跟进及招聘支持，保障 BRBR 深圳分店顺利启动并实现稳定供货。',
+                ach_2_tag: '多品类谈判与成本控制',
+                ach_2_title: '多品类采购协调与交期谈判',
+                ach_2_desc: '跨食品、饮品、包装及设备品类统筹采购并谈判交付条款，兼顾门店运营标准、产品品质与成本控制。',
+
+                c1_title: '比价议价与成本管控',
+                c1_desc: '系统对比供应商报价并谈判交付条款，在满足运营要求与品质标准的前提下落实采购成本控制。',
+                c2_title: '库存规划与供货连续性',
+                c2_desc: '协调采购排期与库存计划，持续跟进订单、供应商要求及日常供货异常，保障不间断供应。',
+                c3_title: '合规证照与多方协调',
+                c3_desc: '对接物业、地方行政部门及服务商处理证照、检查、装修及运营需求，衔接销售、物流与财务团队。',
+                c4_title: '跨境物流与进出口单证',
+                c4_desc: '具备跨境订单供应商寻源、国际货运追踪、发票编制及进出口单证交易/财务记录管理经验。',
+
+                lang_kicker: '跨国供应商沟通壁垒',
+                lang_title: '三语能力在供应链中的实战价值',
+                lang_desc: '食品制造与餐饮供应链横跨国内工厂与国际市场，阿 / 英 / 中三语能力可直接提升供应商沟通与跨国交付效率。点击下方按钮即可实时切换整站语言。',
+                l_ar_lvl: '母语 · Native',
+                l_ar_name: '阿拉伯语',
+                l_ar_desc: '原生中东语言与文化优势，胜任阿拉伯语区供应商沟通、商业谈判及区域食品偏好洞察。',
+                btn_ar: '切换为阿拉伯语浏览本页',
+                l_en_lvl: '专业流利 · Full Professional',
+                l_en_name: '英语',
+                l_en_desc: '流利处理国际采购报价、跨国物流状态对接、进出口单证及跨部门业务协同汇报。',
+                btn_en: '切换为英文浏览本页',
+                l_zh_lvl: '中级交流 · Intermediate',
+                l_zh_name: '中文（普通话）',
+                l_zh_desc: '具备北京与深圳本土落地沟通能力，可直接对接本地食品/包装/设备供应商、物业与行政检查部门。',
+                btn_zh: '当前为中文视图',
+
+                exp_kicker: '职业轨迹',
+                exp_title: '采购、供应链与跨国运营履历',
+                filter_all: '全部经历 (4)',
+                filter_china: '中国',
+                filter_turkiye: '土耳其',
+                filter_syria: '叙利亚',
+
+                edu_kicker: '教育与工具认证',
+                edu_title: '学术背景、供应链技能与培训认证',
+                edu_sub: '高等教育',
+                edu_1_tag: '经济学硕士',
+                edu_1_school: '北京科技大学（University of Science and Technology Beijing）',
+                edu_1_major: '国际贸易（Master of Economics, International Trade）',
+                edu_1_loc: '中国 · 北京',
+                edu_2_tag: '经济学学士',
+                edu_2_school: '大马士革大学（Damascus University）',
+                edu_2_major: '银行与保险（Bachelor of Economics, Banking and Insurance）',
+                edu_2_loc: '叙利亚 · 大马士革',
+                skills_sub: '核心技能与专业培训',
+                skills_g1: '采购与供应链专业技能',
+                skills_g2: '数据分析与项目管理培训',
+
+                contact_loc: '现居中国：北京 / 深圳',
+                contact_title: '欢迎交流食品采购与供应链合作机会',
+                contact_desc: '如您的食品制造、餐饮连锁或跨境贸易团队需要兼具多品类采购统筹、供应商管理与阿/英/中三语背景的供应链人才，欢迎随时联系。',
+                contact_phone_label: '联系电话',
+                contact_email_label: '电子邮箱',
+                btn_copy: '复制',
+                btn_email: '发送邮件',
+                footer_note: '食品采购与供应链个人主页 · 支持 中文 / English / العربية 实时切换',
+
+                toast_phone: '已复制电话：+86 182 1030 1565',
+                toast_email: '已复制邮箱：alaaalrefai9557@hotmail.com',
+                toast_lang: '已切换至中文界面',
+
+                stages: [
+                    {
+                        step: '01',
+                        shortTitle: '寻源比价与议价',
+                        tag: '环节 01 · 采购寻源',
+                        heading: '多品类寻源、供应商比价与交付条款谈判',
+                        summary: '覆盖食品、饮品、包装、设备及日常物资全品类采购，结合运营需求与成本控制目标筛选并谈判优质供应商。',
+                        points: [
+                            '统筹食品、饮品、包装、设备及日常耗材的日常与项目采购工作。',
+                            '系统对比多家供应商报价，谈判交付周期与供货条款，平衡运营需求与成本控制。',
+                            '具备跨境贸易订单供应商调研与发运要求对接经验。'
+                        ]
+                    },
+                    {
+                        step: '02',
+                        shortTitle: '库存与品质保障',
+                        tag: '环节 02 · 履约与库存',
+                        heading: '采购排期、库存计划与产品品质跟进',
+                        summary: '建立可落地的采购节奏与库存计划，主动监控产品质量与到货履约，快速化解影响日常运营的供应问题。',
+                        points: [
+                            '制定并协调采购排期与库存计划，持续跟进订单及供应商交付要求，维持稳定供应。',
+                            '与供应商对接产品质量标准与配送安排，及时跟进并解决影响运营的异常供货问题。',
+                            '运用 Excel 数据分析工具辅助库存、报价与采购执行核对。'
+                        ]
+                    },
+                    {
+                        step: '03',
+                        shortTitle: '新店筹备与合规',
+                        tag: '环节 03 · 落地与合规',
+                        heading: '分店开业供应就绪、装修跟进与证照对接',
+                        summary: '在跨城开店与运营筹备中统筹外部物业、行政审批、装修服务商及供应商资源，确保按期合规开业。',
+                        points: [
+                            '通过采购规划、供应商协调、装修进度跟进及招聘支持，保障深圳分店顺利开业。',
+                            '直接与物业管理方、当地行政办公部门及各类服务商沟通，落实证照办理、检查验收与装修需求。',
+                            '运用 90 小时 PMP 项目管理培训方法推进多方节点协同。'
+                        ]
+                    },
+                    {
+                        step: '04',
+                        shortTitle: '跨境物流与协同',
+                        tag: '环节 04 · 跨境与跨部门',
+                        heading: '国际货运追踪、进出口单证与内部跨部门联动',
+                        summary: '打通从跨境发运追踪、进出口财务行政档案到内部销售/物流/财务协同的完整贸易运营链条。',
+                        points: [
+                            '跟进跨境订单并追踪国际货运交付，与海外供应商保持发运状态同步。',
+                            '编制商业发票，规范维护进出口单证相关的交易、财务与行政档案记录。',
+                            '在土耳其外贸公司统筹行政运营，紧密衔接销售、物流与财务团队，优化内部文档与工作流程。'
+                        ]
+                    }
+                ],
+
+                experiences: [
+                    {
+                        country: 'china',
+                        countryLabel: '中国',
+                        company: 'BRBR Syrian Restaurant',
+                        role: '总经理（General Manager）',
+                        location: '中国 · 北京 / 深圳',
+                        period: 'Oct 2025 – Present',
+                        highlight: '多品类采购 · 比价控本 · 深圳分店筹备',
+                        bullets: [
+                            '统筹门店运营所需的食品、饮品、包装、设备及日常耗材采购。',
+                            '对比供应商报价并谈判交付条款，兼顾门店运营要求与采购成本控制。',
+                            '协调采购排期与库存计划，持续跟进订单及供应商要求以保障供应稳定。',
+                            '与供应商沟通产品质量与配送安排，跟进并处理影响日常运营的供应问题。',
+                            '通过采购规划、供应商协调、装修跟进与招聘支持，助力深圳分店顺利开业。',
+                            '与物业管理方、当地行政部门及服务商对接证照办理、检查验收、装修及日常运营需求。'
+                        ]
+                    },
+                    {
+                        country: 'turkiye',
+                        countryLabel: '土耳其',
+                        company: 'FOI Istanbul Dis Ticaret',
+                        role: '行政经理（Administrative Manager）',
+                        location: '土耳其 · 伊斯坦布尔',
+                        period: 'Jun 2022 – Aug 2023',
+                        highlight: '衔接销售/物流/财务 · 文档与流程优化',
+                        bullets: [
+                            '统筹公司行政运营，衔接销售、物流与财务团队，保持日常业务顺畅运转。',
+                            '优化内部文档体系、工作流程与任务分配，并支持人员配置与财务行政管理。',
+                            '组织产品知识与沟通技巧员工培训，保障团队一致的执行水准。'
+                        ]
+                    },
+                    {
+                        country: 'turkiye',
+                        countryLabel: '土耳其',
+                        company: 'FOI Istanbul Dis Ticaret',
+                        role: '销售经理（Sales Manager）',
+                        location: '土耳其 · 伊斯坦布尔',
+                        period: 'Jan 2021 – Jun 2022',
+                        highlight: '商业谈判 · 竞品分析与定价输入',
+                        bullets: [
+                            '带领并辅导销售团队，指导客户沟通、客户关系管理与商务谈判。',
+                            '分析市场趋势、竞争对手动态与客户需求，识别商业机会并支撑客户细分。',
+                            '复盘销售数据，将市场观察转化为定价策略与销售规划的决策输入。'
+                        ]
+                    },
+                    {
+                        country: 'syria',
+                        countryLabel: '叙利亚',
+                        company: 'Mahrous Institute for Trading',
+                        role: '物流助理（Logistics Assistant）',
+                        location: '叙利亚 · 大马士革',
+                        period: 'Jul 2016 – Aug 2018',
+                        highlight: '跨境供应商调研 · 国际货运追踪 · 进出口单证',
+                        bullets: [
+                            '调研供应商并针对跨境订单协调国际发运与物流要求。',
+                            '跟进订单履约并追踪国际货运交付，持续与供应商沟通确认发运状态。',
+                            '编制商业发票，维护进出口单证相关的交易、财务与行政记录。'
+                        ]
+                    }
+                ],
+
+                skillsCore: [
+                    '供应商协调',
+                    '报价对比与议价',
+                    '采购排期管理',
+                    '库存计划',
+                    '订单跟进履约',
+                    '跨境货运追踪',
+                    '进出口单证管理'
+                ],
+                skillsCert: [
+                    'Excel 数据分析（Excel-based data analysis）',
+                    '商务与高级 Excel 认证（Business and Advanced Excel Certification）',
+                    '90 小时 PMP 项目管理专业培训（90 Hours of PMP Training）'
+                ]
+            },
+
+            en: {
+                dir: 'ltr',
+                htmlLang: 'en',
+                pageTitle: 'Alaa Al Rifai | Food Procurement & Supply Chain',
+                nav_subtitle: 'Food Procurement & Supply Chain',
+                nav_workflow: 'Supply Chain Flow',
+                nav_capabilities: 'Capabilities',
+                nav_languages: 'Trilingual Edge',
+                nav_experience: 'Experience',
+                nav_education: 'Education & Skills',
+                nav_contact: 'Contact',
+
+                hero_badge: 'Open to Food Procurement, Supply Chain & Operations Roles',
+                hero_headline: 'Food Procurement, Supplier Coordination & Cross-Border Supply Chain',
+                hero_summary: "Foodservice operations professional with experience in restaurant procurement, supplier coordination, inventory planning and cross-border logistics. Combines an economics master's degree in International Trade with operational and administrative experience across China, Türkiye and Syria.",
+                location_text: 'Beijing / Shenzhen, China',
+                hero_lang_inline: 'Arabic (Native) · English (Full Professional) · Mandarin Chinese (Intermediate)',
+                cta_contact: 'Get in Touch',
+                cta_print: 'Print / Save PDF',
+                cta_workflow: 'Explore Supply Chain Flow',
+
+                matrix_kicker: 'Hands-On Purchasing Scope',
+                matrix_title: 'Multi-Category Food Supply Matrix',
+                matrix_badge: 'End-to-End Execution',
+                cat_1_title: 'Food Ingredients',
+                cat_1_sub: 'Quality standards & steady supply',
+                cat_2_title: 'Beverages',
+                cat_2_sub: 'Delivery terms & replenishment',
+                cat_3_title: 'Packaging',
+                cat_3_sub: 'Quotation comparison & cost control',
+                cat_4_title: 'Equipment & Daily Supplies',
+                cat_4_sub: 'Branch readiness & daily operations',
+                matrix_focus_label: 'Core Coordination Links',
+                pill_quote: 'Quotation & Terms',
+                pill_inv: 'Inventory Schedules',
+                pill_license: 'Licensing & Inspections',
+                pill_cross: 'Cross-Border Logistics & Docs',
+
+                stat_1_val: '5 Categories',
+                stat_1_title: 'Multi-Category Purchasing',
+                stat_1_sub: 'Food · Beverages · Packaging · Equipment',
+                stat_2_val: '3 Markets',
+                stat_2_title: 'Cross-Border Operations',
+                stat_2_sub: 'China · Türkiye · Syria',
+                stat_3_val: '3 Languages',
+                stat_3_title: 'Supplier Negotiation Edge',
+                stat_3_sub: 'Arabic · English · Mandarin',
+                stat_4_val: '90h PMP',
+                stat_4_title: 'PMP + Advanced Excel',
+                stat_4_sub: 'M.Econ International Trade (USTB)',
+
+                wf_kicker: 'End-to-End Execution',
+                wf_title: 'Food Procurement & Supply Chain Loop',
+                wf_desc: 'Select any of the 4 operational stages below to inspect hands-on responsibilities across sourcing, inventory continuity, branch readiness, and cross-border logistics.',
+                wf_actions_label: 'Key Execution Deliverables',
+
+                cap_kicker: 'Verified Delivery Highlights',
+                cap_title: 'Selected Achievements & Core Capabilities',
+                ach_1_tag: 'Branch Launch Readiness',
+                ach_1_title: 'Shenzhen Branch Procurement & Launch Support',
+                ach_1_desc: 'Supported the Shenzhen branch launch by coordinating procurement planning, supplier readiness, renovation follow-up, and recruitment support.',
+                ach_2_tag: 'Purchasing & Cost Control',
+                ach_2_title: 'Multi-Category Negotiation & Delivery Coordination',
+                ach_2_desc: 'Negotiated delivery terms and coordinated purchasing across food, beverages, packaging, and equipment—balancing operational needs with cost control.',
+
+                c1_title: 'Quotation & Cost Control',
+                c1_desc: 'Comparing supplier quotations and negotiating delivery terms while aligning with operational quality and cost targets.',
+                c2_title: 'Inventory & Supply Continuity',
+                c2_desc: 'Managing purchasing schedules, inventory planning, product quality follow-up, and timely resolution of daily supply issues.',
+                c3_title: 'Compliance & Liaison',
+                c3_desc: 'Liaising with property management, local administrative offices, and service providers on licensing, inspections, and renovation.',
+                c4_title: 'Cross-Border Logistics & Docs',
+                c4_desc: 'Sourcing cross-border suppliers, tracking international shipments, preparing invoices, and maintaining import/export records.',
+
+                lang_kicker: 'Cross-Border Supplier Communication',
+                lang_title: 'Trilingual Value in Food Supply Chains',
+                lang_desc: 'Direct communication across Arabic, English, and Mandarin reduces friction with suppliers, freight partners, and local regulatory offices. Preview this site in any language below.',
+                l_ar_lvl: 'Native',
+                l_ar_name: 'Arabic',
+                l_ar_desc: 'Native fluency for MENA supplier sourcing, commercial terms negotiation, and authentic regional product alignment.',
+                btn_ar: 'Preview site in Arabic',
+                l_en_lvl: 'Full Professional Proficiency',
+                l_en_name: 'English',
+                l_en_desc: 'Full professional command for international trade documentation, cross-border freight coordination, and cross-functional reporting.',
+                btn_en: 'Currently viewing in English',
+                l_zh_lvl: 'Intermediate',
+                l_zh_name: 'Mandarin Chinese',
+                l_zh_desc: 'On-the-ground execution in Beijing and Shenzhen with local food, packaging, and equipment vendors, property management, and local offices.',
+                btn_zh: 'Preview site in Chinese',
+
+                exp_kicker: 'Career Track Record',
+                exp_title: 'Procurement, Supply Chain & Operations Experience',
+                filter_all: 'All Markets (4)',
+                filter_china: 'China',
+                filter_turkiye: 'Türkiye',
+                filter_syria: 'Syria',
+
+                edu_kicker: 'Academic & Analytical Toolkit',
+                edu_title: 'Education, Supply Chain Skills & Training',
+                edu_sub: 'Education',
+                edu_1_tag: 'Master of Economics',
+                edu_1_school: 'University of Science and Technology Beijing (USTB)',
+                edu_1_major: 'International Trade',
+                edu_1_loc: 'Beijing, China',
+                edu_2_tag: 'Bachelor of Economics',
+                edu_2_school: 'Damascus University',
+                edu_2_major: 'Banking and Insurance',
+                edu_2_loc: 'Damascus, Syria',
+                skills_sub: 'Skills & Certifications',
+                skills_g1: 'Procurement & Supply Chain Skills',
+                skills_g2: 'Analytics & Project Management',
+
+                contact_loc: 'Based in Beijing / Shenzhen, China',
+                contact_title: "Let's Connect on Food Procurement & Supply Chain",
+                contact_desc: 'Looking for a trilingual supply chain and procurement operator with hands-on China execution and cross-border logistics experience? Reach out directly.',
+                contact_phone_label: 'Phone',
+                contact_email_label: 'Email',
+                btn_copy: 'Copy',
+                btn_email: 'Send Email',
+                footer_note: 'Food Procurement & Supply Chain Portfolio · Live Trilingual View (中文 / EN / العربية)',
+
+                toast_phone: 'Copied phone: +86 182 1030 1565',
+                toast_email: 'Copied email: alaaalrefai9557@hotmail.com',
+                toast_lang: 'Switched to English',
+
+                stages: [
+                    {
+                        step: '01',
+                        shortTitle: 'Sourcing & Quotations',
+                        tag: 'Stage 01 · Sourcing',
+                        heading: 'Multi-Category Sourcing, Quotation Comparison & Terms Negotiation',
+                        summary: 'Coordinating purchasing across food, beverages, packaging, equipment, and daily supplies while balancing cost control and operational needs.',
+                        points: [
+                            'Coordinated purchasing of food, beverages, packaging, equipment, and daily supplies for restaurant operations.',
+                            'Compared supplier quotations and negotiated delivery terms, factoring in operational requirements and cost control.',
+                            'Researched suppliers and coordinated shipment requirements for cross-border orders.'
+                        ]
+                    },
+                    {
+                        step: '02',
+                        shortTitle: 'Inventory & Quality',
+                        tag: 'Stage 02 · Continuity',
+                        heading: 'Purchasing Schedules, Inventory Planning & Quality Follow-Up',
+                        summary: 'Maintaining reliable daily supply through structured ordering schedules, supplier follow-up, and proactive issue resolution.',
+                        points: [
+                            'Coordinated purchasing schedules and inventory planning, following up on orders and supplier requirements to maintain supply.',
+                            'Worked directly with suppliers on product quality and delivery arrangements, resolving supply issues affecting daily operations.',
+                            'Applied Excel-based data analysis backed by Business & Advanced Excel certification.'
+                        ]
+                    },
+                    {
+                        step: '03',
+                        shortTitle: 'Launch & Compliance',
+                        tag: 'Stage 03 · Launch Readiness',
+                        heading: 'Branch Launch Readiness, Renovation Follow-Up & Licensing Liaison',
+                        summary: 'Coordinating internal procurement readiness with external administrative offices, property teams, and service providers.',
+                        points: [
+                            'Supported the Shenzhen branch launch through procurement planning, supplier coordination, renovation follow-up, and recruitment support.',
+                            'Liaised with property management, local administrative offices, and service providers on licensing, inspections, renovation, and operational needs.',
+                            'Grounded in structured project coordination with 90 hours of PMP training.'
+                        ]
+                    },
+                    {
+                        step: '04',
+                        shortTitle: 'Cross-Border Logistics',
+                        tag: 'Stage 04 · Trade & Coordination',
+                        heading: 'International Delivery Tracking, Trade Documentation & Cross-Team Flow',
+                        summary: 'Connecting international shipment tracking and import/export documentation with seamless sales, logistics, and finance alignment.',
+                        points: [
+                            'Followed up on cross-border orders and tracked international deliveries, liaising with suppliers on shipment status.',
+                            'Prepared invoices and maintained transaction, financial, and administrative records for import and export documentation.',
+                            'Connected sales, logistics, and finance teams in Istanbul while improving internal documentation and workflows.'
+                        ]
+                    }
+                ],
+
+                experiences: [
+                    {
+                        country: 'china',
+                        countryLabel: 'China',
+                        company: 'BRBR Syrian Restaurant',
+                        role: 'General Manager',
+                        location: 'Beijing and Shenzhen, China',
+                        period: 'Oct 2025 – Present',
+                        highlight: 'Multi-Category Purchasing · Cost Control · Shenzhen Launch',
+                        bullets: [
+                            'Coordinated purchasing of food, beverages, packaging, equipment and daily supplies for restaurant operations.',
+                            'Compared supplier quotations and negotiated delivery terms, taking account of operational requirements and cost control.',
+                            'Coordinated purchasing schedules and inventory planning, following up on orders and supplier requirements to maintain supply.',
+                            'Worked with suppliers on product quality and delivery arrangements and followed up on supply issues affecting daily operations.',
+                            'Supported the Shenzhen branch launch through procurement planning, supplier coordination, renovation follow-up and recruitment support.',
+                            'Liaised with property management, local administrative offices and service providers on licensing, inspections, renovation and operational needs.'
+                        ]
+                    },
+                    {
+                        country: 'turkiye',
+                        countryLabel: 'Türkiye',
+                        company: 'FOI Istanbul Dis Ticaret',
+                        role: 'Administrative Manager',
+                        location: 'Istanbul, Türkiye',
+                        period: 'Jun 2022 – Aug 2023',
+                        highlight: 'Sales–Logistics–Finance Alignment · Workflows',
+                        bullets: [
+                            'Coordinated administrative operations and connected sales, logistics and finance teams to keep daily work moving.',
+                            'Improved internal documentation, workflows and task allocation, and supported staffing and financial administration.',
+                            'Delivered employee training on product knowledge and communication to support consistent team performance.'
+                        ]
+                    },
+                    {
+                        country: 'turkiye',
+                        countryLabel: 'Türkiye',
+                        company: 'FOI Istanbul Dis Ticaret',
+                        role: 'Sales Manager',
+                        location: 'Istanbul, Türkiye',
+                        period: 'Jan 2021 – Jun 2022',
+                        highlight: 'Negotiation · Market Analysis & Pricing',
+                        bullets: [
+                            'Led and coached the sales team, guiding customer communication, relationship management and negotiation.',
+                            'Analyzed market trends, competitor activity and customer needs to identify commercial opportunities and inform customer segmentation.',
+                            'Reviewed sales data and translated market observations into inputs for pricing and sales planning.'
+                        ]
+                    },
+                    {
+                        country: 'syria',
+                        countryLabel: 'Syria',
+                        company: 'Mahrous Institute for Trading',
+                        role: 'Logistics Assistant',
+                        location: 'Damascus, Syria',
+                        period: 'Jul 2016 – Aug 2018',
+                        highlight: 'Supplier Sourcing · Shipment Tracking · Import/Export Docs',
+                        bullets: [
+                            'Researched suppliers and coordinated shipment requirements for cross-border orders.',
+                            'Followed up on orders and tracked international deliveries, communicating with suppliers about shipment status.',
+                            'Prepared invoices and maintained transaction, financial and administrative records for import and export documentation.'
+                        ]
+                    }
+                ],
+
+                skillsCore: [
+                    'Supplier Coordination',
+                    'Quotation Comparison',
+                    'Purchasing Schedules',
+                    'Inventory Planning',
+                    'Order Follow-Up',
+                    'Cross-Border Shipment Tracking',
+                    'Import/Export Documentation'
+                ],
+                skillsCert: [
+                    'Excel-Based Data Analysis',
+                    'Business and Advanced Excel Certification',
+                    '90 Hours of PMP Training'
+                ]
+            },
+
+            ar: {
+                dir: 'rtl',
+                htmlLang: 'ar',
+                pageTitle: 'علاء الرفاعي | مشتريات الأغذية وسلاسل الإمداد',
+                nav_subtitle: 'مشتريات الأغذية وسلاسل الإمداد',
+                nav_workflow: 'دورة سلاسل الإمداد',
+                nav_capabilities: 'الإنجازات والقدرات',
+                nav_languages: 'الميزة اللغوية',
+                nav_experience: 'الخبرات المهنية',
+                nav_education: 'التعليم والشهادات',
+                nav_contact: 'تواصل معي',
+
+                hero_badge: 'متاح لفرص مشتريات الأغذية وسلاسل الإمداد والعمليات الدولية',
+                hero_headline: 'خبير في مشتريات الأغذية وتنسيق الموردين وسلاسل الإمداد العابرة للحدود',
+                hero_summary: 'متخصص في عمليات الأغذية والمطاعم مع خبرة عملية في المشتريات وتنسيق الموردين وتخطيط المخزون واللوجستيات العابرة للحدود؛ يجمع بين ماجستير الاقتصاد في التجارة الدولية والخبرة التشغيلية والإدارية في الصين وتركيا وسوريا.',
+                location_text: 'بكين / شنتشن، الصين',
+                hero_lang_inline: 'العربية (لغة أم) · الإنجليزية (إتقان مهني كامل) · الصينية (متوسط)',
+                cta_contact: 'تواصل معي',
+                cta_print: 'طباعة / حفظ PDF',
+                cta_workflow: 'استكشف دورة سلاسل الإمداد',
+
+                matrix_kicker: 'نطاق التنفيذ العملي للمشتريات',
+                matrix_title: 'مصفوفة مشتريات الأغذية متعددة الفئات',
+                matrix_badge: 'تنفيذ متكامل',
+                cat_1_title: 'المواد الغذائية',
+                cat_1_sub: 'ضبط الجودة واستقرار التوريد',
+                cat_2_title: 'المشروبات',
+                cat_2_sub: 'التفاوض على التسليم والجدولة',
+                cat_3_title: 'مواد التغليف',
+                cat_3_sub: 'مقارنة عروض الأسعار وضبط التكاليف',
+                cat_4_title: 'المعدات والمستلزمات اليومية',
+                cat_4_sub: 'جاهزية الفروع واستمرارية التشغيل',
+                matrix_focus_label: 'محاور التنسيق الرئيسية',
+                pill_quote: 'مقارنة الأسعار والتفاوض',
+                pill_inv: 'جدولة الشراء والمخزون',
+                pill_license: 'التراخيص والتفتيش',
+                pill_cross: 'الشحن الدولي ووثائق الاستيراد والتصدير',
+
+                stat_1_val: '5 فئات',
+                stat_1_title: 'مشتريات متعددة الفئات',
+                stat_1_sub: 'أغذية · مشروبات · تغليف · معدات · مستلزمات',
+                stat_2_val: '3 أسواق',
+                stat_2_title: 'عمليات وتجارة دولية',
+                stat_2_sub: 'الصين · تركيا · سوريا',
+                stat_3_val: '3 لغات',
+                stat_3_title: 'تفاوض مباشر مع الموردين',
+                stat_3_sub: 'العربية · الإنجليزية · الصينية',
+                stat_4_val: '90h PMP',
+                stat_4_title: 'تدريب PMP + شهادة Excel متقدم',
+                stat_4_sub: 'ماجستير التجارة الدولية (USTB)',
+
+                wf_kicker: 'منهجية التنفيذ المتكاملة',
+                wf_title: 'دورة مشتريات الأغذية وسلاسل الإمداد',
+                wf_desc: 'اضغط على أي من المراحل الأربع أدناه لاستعراض تفاصيل العمل في البحث عن الموردين وتخطيط المخزون وجاهزية الإطلاق واللوجستيات الدولية.',
+                wf_actions_label: 'أبرز المهام التنفيذية',
+
+                cap_kicker: 'نتائج عملية موثّقة',
+                cap_title: 'أبرز الإنجازات والقدرات التخصصية',
+                ach_1_tag: 'جاهزية إطلاق الفروع',
+                ach_1_title: 'دعم إطلاق فرع شنتشن عبر تخطيط المشتريات',
+                ach_1_desc: 'دعم إطلاق فرع شنتشن من خلال تنسيق تخطيط المشتريات، وضمان جاهزية الموردين، ومتابعة أعمال التجهيز والتجديد، ومساندة التوظيف.',
+                ach_2_tag: 'التفاوض وضبط التكاليف',
+                ach_2_title: 'التفاوض على شروط التسليم وتنسيق المشتريات',
+                ach_2_desc: 'التفاوض على شروط التسليم وتنسيق عمليات الشراء عبر فئات الأغذية والمشروبات والتغليف والمعدات بما يوازن بين المتطلبات التشغيلية وضبط التكاليف.',
+
+                c1_title: 'مقارنة العروض وضبط التكاليف',
+                c1_desc: 'مقارنة عروض أسعار الموردين والتفاوض على شروط التسليم بما يراعي المتطلبات التشغيلية وكفاءة التكلفة.',
+                c2_title: 'تخطيط المخزون واستمرارية التوريد',
+                c2_desc: 'تنظيم جداول الشراء وتخطيط المخزون، ومتابعة جودة المنتجات ومعالجة مشكلات التوريد لضمان عدم انقطاع العمل.',
+                c3_title: 'الامتثال والتنسيق مع الجهات المحلية',
+                c3_desc: 'التنسيق مع إدارات العقارات والمكاتب الإدارية المحلية ومقدمي الخدمات بشأن التراخيص والتفتيش والتجديد.',
+                c4_title: 'اللوجستيات الدولية والوثائق التجارية',
+                c4_desc: 'البحث عن الموردين العابرين للحدود، وتتبع الشحنات الدولية، وإعداد الفواتير وسجلات وثائق الاستيراد والتصدير.',
+
+                lang_kicker: 'ميزة التواصل في سلاسل الإمداد',
+                lang_title: 'القيمة العملية للإتقان الثلاثي اللغات',
+                lang_desc: 'يتيح التواصل المباشر بالعربية والإنجليزية والصينية تقليل فجوات التنسيق مع الموردين وشركات الشحن والجهات التنظيمية. يمكنك تبديل لغة الموقع بالكامل أدناه.',
+                l_ar_lvl: 'اللغة الأم · Native',
+                l_ar_name: 'اللغة العربية',
+                l_ar_desc: 'تواصل أصيل مع الموردين والشركاء في منطقة الشرق الأوسط وإدارة المفاوضات التجارية بدقة.',
+                btn_ar: 'أنت تتصفح الموقع بالعربية حالياً',
+                l_en_lvl: 'إتقان مهني كامل · Full Professional',
+                l_en_name: 'اللغة الإنجليزية',
+                l_en_desc: 'إدارة وثائق التجارة الدولية، وتتبع الشحنات العابرة للحدود، والتنسيق الإداري واللوجستي الدولي.',
+                btn_en: 'معاينة الموقع باللغة الإنجليزية',
+                l_zh_lvl: 'مستوى متوسط · Intermediate',
+                l_zh_name: 'اللغة الصينية (الماندرين)',
+                l_zh_desc: 'التنفيذ الميداني المباشر في بكين وشنتشن مع موردي الأغذية والتغليف والمعدات والجهات الإدارية المحلية.',
+                btn_zh: 'معاينة الموقع باللغة الصينية',
+
+                exp_kicker: 'المسيرة المهنية',
+                exp_title: 'خبرات المشتريات وسلاسل الإمداد والعمليات',
+                filter_all: 'جميع الأسواق (4)',
+                filter_china: 'الصين',
+                filter_turkiye: 'تركيا',
+                filter_syria: 'سوريا',
+
+                edu_kicker: 'التأهيل الأكاديمي والمهني',
+                edu_title: 'التعليم، مهارات سلاسل الإمداد والتدريب',
+                edu_sub: 'التعليم العالي',
+                edu_1_tag: 'ماجستير في الاقتصاد',
+                edu_1_school: 'جامعة بكين للعلوم والتكنولوجيا (USTB)',
+                edu_1_major: 'التجارة الدولية (International Trade)',
+                edu_1_loc: 'بكين، الصين',
+                edu_2_tag: 'بكالوريوس في الاقتصاد',
+                edu_2_school: 'جامعة دمشق (Damascus University)',
+                edu_2_major: 'المصارف والتأمين (Banking and Insurance)',
+                edu_2_loc: 'دمشق، سوريا',
+                skills_sub: 'المهارات والشهادات المهنية',
+                skills_g1: 'مهارات المشتريات وسلاسل الإمداد',
+                skills_g2: 'تحليل البيانات وإدارة المشاريع',
+
+                contact_loc: 'مقيم في الصين: بكين / شنتشن',
+                contact_title: 'لنتواصل حول فرص مشتريات الأغذية وسلاسل الإمداد',
+                contact_desc: 'إذا كنتم تبحثون عن متخصص ثلاثي اللغات في مشتريات الأغذية وتنسيق الموردين واللوجستيات الدولية مع خبرة ميدانية في الصين، يسعدني تواصلكم المباشر.',
+                contact_phone_label: 'رقم الهاتف',
+                contact_email_label: 'البريد الإلكتروني',
+                btn_copy: 'نسخ',
+                btn_email: 'إرسال بريد إلكتروني',
+                footer_note: 'ملف مهني في مشتريات الأغذية وسلاسل الإمداد · يدعم العربية / English / 中文',
+
+                toast_phone: 'تم نسخ رقم الهاتف: +86 182 1030 1565',
+                toast_email: 'تم نسخ البريد الإلكتروني: alaaalrefai9557@hotmail.com',
+                toast_lang: 'تم التبديل إلى اللغة العربية',
+
+                stages: [
+                    {
+                        step: '01',
+                        shortTitle: 'الموردون والأسعار',
+                        tag: 'المرحلة 01 · التوريد والتفاوض',
+                        heading: 'مشتريات متعددة الفئات ومقارنة العروض والتفاوض على التسليم',
+                        summary: 'إدارة مشتريات الأغذية والمشروبات والتغليف والمعدات مع التوازن بين جودة التشغيل وكفاءة التكاليف.',
+                        points: [
+                            'تنسيق شراء الأغذية والمشروبات والتغليف والمعدات والمستلزمات اليومية لعمليات التشغيل.',
+                            'مقارنة عروض أسعار الموردين والتفاوض على شروط التسليم مع مراعاة المتطلبات التشغيلية وضبط التكاليف.',
+                            'البحث عن الموردين وتنسيق متطلبات الشحن للطلبات العابرة للحدود.'
+                        ]
+                    },
+                    {
+                        step: '02',
+                        shortTitle: 'المخزون والجودة',
+                        tag: 'المرحلة 02 · استمرارية الإمداد',
+                        heading: 'جداول الشراء وتخطيط المخزون ومتابعة الجودة والتسليم',
+                        summary: 'الحفاظ على استقرار التوريد اليومي من خلال جدولة دقيقة للمخزون ومتابعة مباشرة لجودة المنتجات.',
+                        points: [
+                            'تنسيق جداول الشراء وتخطيط المخزون، ومتابعة الطلبات ومتطلبات الموردين لضمان استمرارية التوريد.',
+                            'العمل مع الموردين على جودة المنتجات وترتيبات التسليم ومتابعة ومعالجة مشكلات الإمداد اليومية.',
+                            'تطبيق تحليل البيانات عبر Excel استناداً إلى شهادة Excel للأعمال والمستوى المتقدم.'
+                        ]
+                    },
+                    {
+                        step: '03',
+                        shortTitle: 'الإطلاق والامتثال',
+                        tag: 'المرحلة 03 · جاهزية التشغيل',
+                        heading: 'جاهزية إطلاق الفرع ومتابعة التجديد والتنسيق التنظيمي',
+                        summary: 'ربط جاهزية المشتريات والموردين بالتنسيق الخارجي مع الجهات الإدارية وإدارات العقارات ومقدمي الخدمات.',
+                        points: [
+                            'دعم إطلاق فرع شنتشن عبر تخطيط المشتريات وتنسيق الموردين ومتابعة التجديد ودعم التوظيف.',
+                            'التواصل مع إدارة العقارات والمكاتب الإدارية المحلية ومقدمي الخدمات حول التراخيص والتفتيش والتجديد.',
+                            'الاستفادة من 90 ساعة تدريبية في إدارة المشاريع الاحترافية (PMP) لضبط مراحل التنفيذ.'
+                        ]
+                    },
+                    {
+                        step: '04',
+                        shortTitle: 'اللوجستيات الدولية',
+                        tag: 'المرحلة 04 · الشحن والتكامل',
+                        heading: 'تتبع الشحنات الدولية ووثائق التجارة والتنسيق بين الأقسام',
+                        summary: 'ربط تتبع الشحنات العابرة للحدود وتوثيق الاستيراد والتصدير بالتكامل الداخلي بين المبيعات واللوجستيات والمالية.',
+                        points: [
+                            'متابعة الطلبات الدولية وتتبع الشحنات والتواصل المستمر مع الموردين بشأن حالة الشحن.',
+                            'إعداد الفواتير وحفظ السجلات المالية والإدارية الخاصة بوثائق الاستيراد والتصدير.',
+                            'ربط فرق المبيعات واللوجستيات والمالية في إسطنبول وتطوير التوثيق الداخلي وسير العمل.'
+                        ]
+                    }
+                ],
+
+                experiences: [
+                    {
+                        country: 'china',
+                        countryLabel: 'الصين',
+                        company: 'BRBR Syrian Restaurant',
+                        role: 'المدير العام (General Manager)',
+                        location: 'بكين وشنتشن، الصين',
+                        period: 'Oct 2025 – Present',
+                        highlight: 'مشتريات متعددة الفئات · ضبط التكاليف · إطلاق شنتشن',
+                        bullets: [
+                            'تنسيق شراء الأغذية والمشروبات والتغليف والمعدات والمستلزمات اليومية لعمليات المطعم.',
+                            'مقارنة عروض أسعار الموردين والتفاوض على شروط التسليم مع مراعاة المتطلبات التشغيلية وضبط التكاليف.',
+                            'تنسيق جداول الشراء وتخطيط المخزون، ومتابعة الطلبات ومتطلبات الموردين لضمان استمرار التوريد.',
+                            'العمل مع الموردين على جودة المنتجات وترتيبات التسليم ومتابعة مشكلات التوريد المؤثرة على العمل اليومي.',
+                            'دعم إطلاق فرع شنتشن من خلال تخطيط المشتريات وتنسيق الموردين ومتابعة التجديد ودعم التوظيف.',
+                            'التواصل مع إدارة العقارات والمكاتب الإدارية المحلية ومقدمي الخدمات بشأن التراخيص والتفتيش والتجديد والاحتياجات التشغيلية.'
+                        ]
+                    },
+                    {
+                        country: 'turkiye',
+                        countryLabel: 'تركيا',
+                        company: 'FOI Istanbul Dis Ticaret',
+                        role: 'المدير الإداري (Administrative Manager)',
+                        location: 'إسطنبول، تركيا',
+                        period: 'Jun 2022 – Aug 2023',
+                        highlight: 'ربط المبيعات واللوجستيات والمالية · تطوير سير العمل',
+                        bullets: [
+                            'تنسيق العمليات الإدارية وربط فرق المبيعات واللوجستيات والمالية لضمان انسيابية العمل اليومي.',
+                            'تحسين التوثيق الداخلي وسير العمل وتوزيع المهام ودعم التوظيف والإدارة المالية.',
+                            'تقديم تدريبات للموظفين حول المعرفة بالمنتجات ومهارات التواصل لضمان أداء متسق للفريق.'
+                        ]
+                    },
+                    {
+                        country: 'turkiye',
+                        countryLabel: 'تركيا',
+                        company: 'FOI Istanbul Dis Ticaret',
+                        role: 'مدير المبيعات (Sales Manager)',
+                        location: 'إسطنبول، تركيا',
+                        period: 'Jan 2021 – Jun 2022',
+                        highlight: 'التفاوض التجاري · تحليل السوق والتسعير',
+                        bullets: [
+                            'قيادة وتدريب فريق المبيعات وتوجيههم في التواصل مع العملاء وإدارة العلاقات والتفاوض.',
+                            'تحليل اتجاهات السوق ونشاط المنافسين واحتياجات العملاء لاكتشاف الفرص التجارية وتقسيم العملاء.',
+                            'مراجعة بيانات المبيعات وتحويل الملاحظات السوقية إلى مدخلات لعمليات التسعير وتخطيط المبيعات.'
+                        ]
+                    },
+                    {
+                        country: 'syria',
+                        countryLabel: 'سوريا',
+                        company: 'Mahrous Institute for Trading',
+                        role: 'مساعد لوجستيات (Logistics Assistant)',
+                        location: 'دمشق، سوريا',
+                        period: 'Jul 2016 – Aug 2018',
+                        highlight: 'البحث عن الموردين · تتبع الشحنات · وثائق الاستيراد والتصدير',
+                        bullets: [
+                            'البحث عن الموردين وتنسيق متطلبات الشحن للطلبات العابرة للحدود.',
+                            'متابعة الطلبات وتتبع الشحنات الدولية والتواصل مع الموردين بشأن حالة الشحن.',
+                            'إعداد الفواتير وحفظ السجلات التجارية والمالية والإدارية الخاصة بوثائق الاستيراد والتصدير.'
+                        ]
+                    }
+                ],
+
+                skillsCore: [
+                    'تنسيق الموردين',
+                    'مقارنة عروض الأسعار',
+                    'جداول المشتريات',
+                    'تخطيط المخزون',
+                    'متابعة الطلبات',
+                    'تتبع الشحنات العابرة للحدود',
+                    'وثائق الاستيراد والتصدير'
+                ],
+                skillsCert: [
+                    'تحليل البيانات باستخدام Excel',
+                    'شهادة Excel للأعمال والمستوى المتقدم',
+                    '90 ساعة تدريبية في إدارة المشاريع الاحترافية (PMP)'
+                ]
+            }
+        };
+
+        let currentLang = 'zh';
+        let currentStage = 0;
+        let currentExpFilter = 'all';
+
+        function setLanguage(lang, silent = false) {
+            if (!I18N[lang]) return;
+            currentLang = lang;
+            const dict = I18N[lang];
+
+            document.documentElement.setAttribute('dir', dict.dir);
+            document.documentElement.setAttribute('lang', dict.htmlLang);
+            document.title = dict.pageTitle;
+
+            document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
+                const active = btn.getAttribute('data-lang-btn') === lang;
+                const isAr = btn.getAttribute('data-lang-btn') === 'ar';
+                btn.className = active
+                    ? 'lang-btn px-2.5 sm:px-3 py-1.5 text-xs font-bold rounded-lg transition-all cursor-pointer bg-forest-900 text-white shadow-sm' + (isAr ? ' font-arabic' : '')
+                    : 'lang-btn px-2.5 sm:px-3 py-1.5 text-xs font-semibold rounded-lg transition-all cursor-pointer text-slate-600 hover:text-forest-900 hover:bg-white' + (isAr ? ' font-arabic' : '');
+            });
+
+            document.querySelectorAll('[data-i18n]').forEach((el) => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key] !== undefined) el.textContent = dict[key];
+            });
+
+            renderStages();
+            renderExperience();
+            renderSkills();
+
+            if (!silent) showToast(dict.toast_lang, 'info');
+        }
+
+        function selectStage(idx) {
+            currentStage = idx;
+            renderStages();
+        }
+
+        function renderStages() {
+            const stages = I18N[currentLang].stages;
+            document.querySelectorAll('[data-stage-btn]').forEach((btn) => {
+                const idx = Number(btn.getAttribute('data-stage-btn'));
+                const s = stages[idx];
+                const active = idx === currentStage;
+                btn.className = active
+                    ? 'stage-btn text-start p-4 rounded-2xl border transition-all cursor-pointer bg-forest-900 text-white border-forest-900 shadow-md'
+                    : 'stage-btn text-start p-4 rounded-2xl border transition-all cursor-pointer bg-stone-50 text-slate-800 border-stone-200 hover:border-forest-700 hover:bg-white';
+                btn.innerHTML = `
+                    <div class="text-xs font-bold ${active ? 'text-emerald-300' : 'text-forest-800'} mb-1">${escapeHtml(s.step)}</div>
+                    <div class="text-sm font-bold leading-snug">${escapeHtml(s.shortTitle)}</div>
+                `;
+            });
+
+            const activeStage = stages[currentStage];
+            document.getElementById('stage-tag').textContent = activeStage.tag;
+            document.getElementById('stage-heading').textContent = activeStage.heading;
+            document.getElementById('stage-summary').textContent = activeStage.summary;
+            document.getElementById('stage-points').innerHTML = activeStage.points.map((pt) => `
+                <li class="flex items-start gap-2.5 leading-relaxed">
+                    <span class="mt-2 w-1.5 h-1.5 rounded-full bg-forest-700 shrink-0"></span>
+                    <span>${escapeHtml(pt)}</span>
+                </li>
+            `).join('');
+        }
+
+        function filterExperience(country) {
+            currentExpFilter = country;
+            renderExperience();
+        }
+
+        function renderExperience() {
+            const dict = I18N[currentLang];
+            document.querySelectorAll('[data-exp-filter]').forEach((btn) => {
+                const active = btn.getAttribute('data-exp-filter') === currentExpFilter;
+                btn.className = active
+                    ? 'exp-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition-all cursor-pointer bg-forest-900 text-white border-forest-900 shadow-sm'
+                    : 'exp-filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer bg-white text-slate-600 border-stone-200 hover:border-forest-700 hover:text-slate-900';
+            });
+
+            const list = currentExpFilter === 'all'
+                ? dict.experiences
+                : dict.experiences.filter((item) => item.country === currentExpFilter);
+
+            document.getElementById('experience-list').innerHTML = list.map((exp) => {
+                const dot = exp.country === 'china'
+                    ? 'bg-forest-700 ring-emerald-100'
+                    : exp.country === 'turkiye'
+                        ? 'bg-slate-900 ring-stone-200'
+                        : 'bg-amber-600 ring-amber-100';
+                const badge = exp.country === 'china'
+                    ? 'bg-emerald-50 text-forest-900 border-emerald-200'
+                    : exp.country === 'turkiye'
+                        ? 'bg-stone-100 text-slate-900 border-stone-300'
+                        : 'bg-amber-50 text-amber-900 border-amber-200';
+
+                return `
+                    <article class="relative ps-7 sm:ps-9">
+                        <span class="absolute -start-[9px] top-6 w-4 h-4 rounded-full ${dot} ring-4"></span>
+                        <div class="bg-white rounded-2xl p-5 sm:p-7 border border-stone-200 shadow-sm hover:shadow-md transition-all">
+                            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 mb-3">
+                                <div>
+                                    <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                                        <span class="px-2.5 py-0.5 rounded-md text-xs font-bold border ${badge}">${escapeHtml(exp.countryLabel)}</span>
+                                        <span class="text-xs font-semibold text-amber-700">${escapeHtml(exp.highlight)}</span>
+                                    </div>
+                                    <h3 class="text-lg sm:text-xl font-extrabold text-slate-900">${escapeHtml(exp.role)}</h3>
+                                    <div class="text-sm sm:text-base font-bold text-forest-800 mt-0.5">${escapeHtml(exp.company)}</div>
+                                </div>
+                                <div class="flex flex-wrap sm:flex-col sm:items-end gap-1.5 text-xs font-semibold text-slate-500 shrink-0">
+                                    <span dir="ltr" class="px-3 py-1 rounded-lg bg-stone-100 text-slate-900 border border-stone-200">${escapeHtml(exp.period)}</span>
+                                    <span>${escapeHtml(exp.location)}</span>
+                                </div>
+                            </div>
+                            <ul class="space-y-2 text-sm text-slate-600 leading-relaxed pt-3 border-t border-stone-100">
+                                ${exp.bullets.map((b) => `
+                                    <li class="flex items-start gap-2.5">
+                                        <span class="mt-2 w-1.5 h-1.5 rounded-full bg-forest-700 shrink-0"></span>
+                                        <span>${escapeHtml(b)}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        function renderSkills() {
+            const dict = I18N[currentLang];
+            document.getElementById('skills-core').innerHTML = dict.skillsCore.map((s) => `
+                <span class="px-3 py-1.5 rounded-xl bg-white border border-stone-200 text-slate-800 text-xs sm:text-sm font-semibold shadow-sm">${escapeHtml(s)}</span>
+            `).join('');
+
+            document.getElementById('skills-cert').innerHTML = dict.skillsCert.map((c) => `
+                <li class="flex items-start gap-2.5">
+                    <svg class="w-4 h-4 text-forest-700 mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                    <span class="font-medium text-slate-800">${escapeHtml(c)}</span>
+                </li>
+            `).join('');
+        }
+
+        function copyToClipboard(text, type) {
+            try {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.setAttribute('readonly', '');
+                ta.style.position = 'fixed';
+                ta.style.top = '-9999px';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                ta.setSelectionRange(0, 99999);
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+
+                const dict = I18N[currentLang];
+                showToast(type === 'phone' ? dict.toast_phone : dict.toast_email, 'success');
+            } catch (e) {
+                showToast(text, 'info');
+            }
+        }
+
+        function showToast(msg, variant = 'success') {
+            const container = document.getElementById('toast-container');
+            if (!container) return;
+            const toast = document.createElement('div');
+            const bg = variant === 'success' ? 'bg-forest-800 border-emerald-600' : 'bg-slate-900 border-slate-700';
+            toast.className = `pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl ${bg} text-white text-xs sm:text-sm font-semibold shadow-xl border transition-all duration-300 opacity-0 translate-y-2`;
+            toast.innerHTML = `
+                <svg class="w-4 h-4 text-emerald-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                <span>${escapeHtml(msg)}</span>
+            `;
+            container.appendChild(toast);
+            requestAnimationFrame(() => toast.classList.remove('opacity-0', 'translate-y-2'));
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+                setTimeout(() => toast.remove(), 300);
+            }, 2500);
+        }
+
+        function toggleMobileMenu() {
+            const m = document.getElementById('mobile-menu');
+            if (m) m.classList.toggle('hidden');
+        }
+
+        function closeMobileMenu() {
+            const m = document.getElementById('mobile-menu');
+            if (m) m.classList.add('hidden');
+        }
+
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function initScrollReveal() {
+            const els = document.querySelectorAll('.reveal');
+            if (!('IntersectionObserver' in window)) {
+                els.forEach((el) => el.classList.add('visible'));
+                return;
+            }
+            const obs = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+            els.forEach((el) => obs.observe(el));
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            setLanguage('zh', true);
+            initScrollReveal();
+        });
+    </script>
+</body>
+</html>
